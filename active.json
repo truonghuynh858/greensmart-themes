@@ -67,7 +67,7 @@
       "snow": true,
       "lights": true,
       "startDate": "2026-12-01",
-      "endDate": "2026-12-27",
+      "endDate": "2026-12-02",
       "packUrl": "https://raw.githubusercontent.com/truonghuynh858/greensmart-themes/main/packs/noel_2026.zip",
       "sha256": "986dcf393b20acd64a5acff80b1598ce057774538e2feb5f3eee77136208cad1"
     },
@@ -80,7 +80,7 @@
       "highlightColor": "#FBBF24",
       "snow": true,
       "lights": true,
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-3",
       "endDate": "2027-01-03",
       "packUrl": "https://raw.githubusercontent.com/truonghuynh858/greensmart-themes/main/packs/newyear.zip",
       "sha256": "3d3b37def4bba836191c1e3989ee0984479a8115c666d3647a4c13a52f2fd6e9"

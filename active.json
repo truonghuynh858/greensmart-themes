@@ -1,0 +1,15 @@
+{
+  "active": true,
+  "themeId": "noel_2026",
+  "version": 1,
+  "tagline": "SIÊU THỊ ĐIỆN MÁY · NOEL",
+  "accentColor": "#C62828",
+  "accentDarkColor": "#991B1B",
+  "highlightColor": "#FBBF24",
+  "snow": true,
+  "lights": true,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-31",
+  "packUrl": "https://raw.githubusercontent.com/truonghuynh858/greensmart-themes/main/packs/noel_2026.zip",
+  "sha256": "986dcf393b20acd64a5acff80b1598ce057774538e2feb5f3eee77136208cad1"
+}

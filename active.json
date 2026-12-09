@@ -1,5 +1,5 @@
 {
-  "active": false,
+  "active": true,
   "themes": [
     {
       "themeId": "le304_2026",
@@ -67,7 +67,7 @@
       "snow": true,
       "lights": true,
       "startDate": "2026-12-01",
-      "endDate": "2026-12-02",
+      "endDate": "2026-12-28",
       "packUrl": "https://raw.githubusercontent.com/truonghuynh858/greensmart-themes/main/packs/noel_2026.zip",
       "sha256": "986dcf393b20acd64a5acff80b1598ce057774538e2feb5f3eee77136208cad1"
     },
@@ -94,7 +94,7 @@
       "highlightColor": "#FACC15",
       "snow": false,
       "lights": true,
-      "startDate": "2026-12-02",
+      "startDate": "2027-12-02",
       "endDate": "2027-02-15",
       "packUrl": "https://raw.githubusercontent.com/truonghuynh858/greensmart-themes/main/packs/tet.zip",
       "sha256": "f5c5c40f60043434736f8e0a0fad8eaf66399ee5db77c7b222fb36758de0a0e7"
